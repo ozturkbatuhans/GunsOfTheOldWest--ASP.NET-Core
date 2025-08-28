@@ -1,0 +1,44 @@
+﻿@model GunsOfTheOldWest.Models.WinnerModel
+
+@{
+    ViewData["Title"] = "Winnaar";
+}
+
+<h2>Scherpschutter!</h2>
+
+<form asp-action="SubmitWinner" method="post">
+    <div>
+        <label>Voornaam</label>
+        <input asp-for="FirstName" />
+        <span asp-validation-for="FirstName" style="color:red"></span>
+    </div>
+
+    <div>
+        <label>Familienaam</label>
+        <input asp-for="LastName" />
+        <span asp-validation-for="LastName" style="color:red"></span>
+    </div>
+
+    <div>
+        <label>Email</label>
+        <input asp-for="Email" />
+        <span asp-validation-for="Email" style="color:red"></span>
+    </div>
+
+    <div>
+        <label>Telefoonnummer</label>
+        <input asp-for="Phone" />
+        <span asp-validation-for="Phone" style="color:red"></span>
+    </div>
+
+    <button type="submit">Versturen</button>
+</form>
+
+<form asp-action="Index" method="get">
+    <button type="submit">Terug naar Start</button>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
+

@@ -1,0 +1,29 @@
+﻿@{
+    ViewData["Title"] = "Koop kogels";
+}
+
+<h2>Kies je pakket</h2>
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+    <form asp-action="BuyBullets" method="post">
+        <input type="hidden" name="amount" value="2" />
+        <button type="submit" style="width: 200px; height: 100px; background-color: silver; border: 5px solid darkgray;">
+            Koop 2 kogels voor €1
+        </button>
+    </form>
+
+    <form asp-action="BuyBullets" method="post">
+        <input type="hidden" name="amount" value="7" />
+        <button type="submit" style="width: 200px; height: 100px; background-color: silver; border: 5px solid darkgray;">
+            Koop 7 kogels voor €4
+        </button>
+    </form>
+
+    <form asp-action="BuyBullets" method="post">
+        <input type="hidden" name="amount" value="12" />
+        <button type="submit" style="width: 200px; height: 100px; background-color: silver; border: 5px solid darkgray;">
+            Koop 12 kogels voor €7
+        </button>
+    </form>
+</div>
+

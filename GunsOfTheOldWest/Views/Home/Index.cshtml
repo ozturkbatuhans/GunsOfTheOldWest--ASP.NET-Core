@@ -1,0 +1,12 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<h1 style="text-align:center;">Guns of the Old West</h1>
+
+<div style="text-align:center; padding: 40px; background: linear-gradient(to bottom, #e0e0e0, #ffffff);">
+    <form asp-action="Fire" method="post">
+        <button type="submit" style="width: 120px; height: 120px; border-radius: 50%; border: 5px solid darkgray; background-color: silver;"></button>
+    </form>
+    <p>Nog @ViewBag.Bullets kogels</p>
+</div>

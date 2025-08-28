@@ -1,0 +1,26 @@
+﻿@model GunsOfTheOldWest.Models.WinnerModel
+
+@{
+    ViewData["Title"] = "Samenvatting";
+}
+
+<h2>Samenvatting</h2>
+
+<ul>
+    <li><strong>Voornaam:</strong> @Model.FirstName</li>
+    <li><strong>Familienaam:</strong> @Model.LastName</li>
+    <li><strong>Email:</strong> @Model.Email</li>
+    <li><strong>Telefoonnummer:</strong> @Model.Phone</li>
+    <li><strong>Datum:</strong> @Model.SubmittedAt.ToString("dd/MM/yyyy HH:mm")</li>
+</ul>
+
+<hr />
+
+<div style="font-size: small; font-style: italic;">
+    <p>Over de auteur: Batuhan Ozturk</p> 
+</div>
+
+<form asp-action="Index" method="get">
+    <button type="submit">Terug naar Start</button>
+</form>
+
